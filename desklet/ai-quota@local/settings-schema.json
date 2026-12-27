@@ -1,0 +1,47 @@
+{
+  "refresh-interval": {
+    "type": "spinbutton",
+    "default": 300,
+    "min": 30,
+    "max": 3600,
+    "step": 30,
+    "units": "秒",
+    "description": "自动刷新间隔",
+    "tooltip": "采集器多久运行一次；点击右上角刷新按钮不受此限制"
+  },
+  "display-mode": {
+    "type": "combobox",
+    "default": "remaining",
+    "description": "限流窗口显示",
+    "tooltip": "选择显示剩余量还是已用量；颜色始终反映剩余量",
+    "options": {
+      "剩余量（推荐）": "remaining",
+      "已用量": "used"
+    }
+  },
+  "card-width": {
+    "type": "spinbutton",
+    "default": 300,
+    "min": 280,
+    "max": 480,
+    "step": 10,
+    "units": "像素",
+    "description": "卡片宽度"
+  },
+  "card-opacity": {
+    "type": "scale",
+    "default": 0.92,
+    "min": 0.5,
+    "max": 1.0,
+    "step": 0.02,
+    "digits": 2,
+    "show-value": true,
+    "description": "卡片不透明度",
+    "tooltip": "1.0 为完全不透明"
+  },
+  "show-updated": {
+    "type": "switch",
+    "default": true,
+    "description": "在标题栏显示更新时间"
+  }
+}

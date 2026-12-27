@@ -1,0 +1,9 @@
+{
+  "uuid": "ai-quota@local",
+  "name": "AI 额度",
+  "description": "在桌面上显示 OpenCode Go 用量与 DeepSeek 余额",
+  "icon": "utilities-system-monitor",
+  "prevent-decorations": true,
+  "max-instances": 1,
+  "version": "0.1.0"
+}

@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "updated_at": 1800007200000,
+  "demo": true,
+  "providers": {
+    "opencode_go": {
+      "id": "opencode_go",
+      "label": "OpenCode Go",
+      "status": "ok",
+      "fetched_at": 1800007200000,
+      "last_success_at": 1800007200000,
+      "error": null,
+      "error_code": null,
+      "credential_source": "demo",
+      "plan": "Go",
+      "windows": [
+        {
+          "id": "rolling",
+          "label": "5 小时",
+          "used_percent": 12,
+          "remaining_percent": 88,
+          "status": "ok",
+          "resets_at": 1800016860000
+        },
+        {
+          "id": "weekly",
+          "label": "每周",
+          "used_percent": 34,
+          "remaining_percent": 66,
+          "status": "ok",
+          "resets_at": 1800126000000
+        },
+        {
+          "id": "monthly",
+          "label": "每月",
+          "used_percent": 58,
+          "remaining_percent": 42,
+          "status": "ok",
+          "resets_at": 1801573200000
+        }
+      ]
+    },
+    "deepseek": {
+      "id": "deepseek",
+      "label": "DeepSeek",
+      "status": "ok",
+      "fetched_at": 1800007200000,
+      "last_success_at": 1800007200000,
+      "error": null,
+      "error_code": null,
+      "credential_source": "demo",
+      "is_available": true,
+      "balances": [
+        {
+          "currency": "CNY",
+          "total": "12.83",
+          "granted": "0.00",
+          "topped_up": "12.83"
+        }
+      ]
+    }
+  }
+}
